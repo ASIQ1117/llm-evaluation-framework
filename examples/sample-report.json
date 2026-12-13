@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "k": 3,
+  "count": 3,
+  "aggregate": {
+    "exact_match": 0.3333333333333333,
+    "token_f1": 0.4666666666666667,
+    "recall_at_k": 0.6666666666666666,
+    "mrr_at_k": 0.5,
+    "latency_ms": 180,
+    "p95_latency_ms": 240,
+    "total_cost_usd": "0.0006"
+  },
+  "cases": [
+    {
+      "id": "rag-001",
+      "exact_match": 1.0,
+      "token_f1": 1.0,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "latency_ms": 120,
+      "cost_usd": "0.0002"
+    },
+    {
+      "id": "rag-002",
+      "exact_match": 0.0,
+      "token_f1": 0.4,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 0.5,
+      "latency_ms": 180,
+      "cost_usd": "0.0003"
+    },
+    {
+      "id": "rag-003",
+      "exact_match": 0.0,
+      "token_f1": 0.0,
+      "recall_at_k": 0.0,
+      "mrr_at_k": 0.0,
+      "latency_ms": 240,
+      "cost_usd": "0.0001"
+    }
+  ],
+  "regressions": []
+}
